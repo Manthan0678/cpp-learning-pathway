@@ -6,11 +6,18 @@ double celsiusToFahrenheit(double celsius) {
 
 bool isEven(int number) {
     return number % 2 == 0;
-
-int maxofthree(int a , int b , int c)
-
 }
 
+int maxOfThree(int a, int b, int c) {
+    int maxVal = a;
+    if (b > maxVal) {
+        maxVal = b;
+    }
+    if (c > maxVal) {
+        maxVal = c;
+    }
+    return maxVal;
+}
 int main() {
     double celsius{};
     std::cout << "Enter the temperature in Celsius: ";
@@ -27,6 +34,10 @@ int main() {
     } else {
         std::cout << inputNumber << " is odd.\n";
     }
+    int a, b, c;
+    std::cout << "Enter three numbers to find the maximum:\n";
+    std::cin >> a >> b >> c;
+    std::cout << "The maximum of " << a << ", " << b << ", and " << c << " is " << maxOfThree(a, b, c) << ".\n";
 
     return 0;
 }
