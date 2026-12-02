@@ -1,0 +1,12 @@
+cd "/home/manthan/Documents/cpp folder/learning_pathway"
+
+cat << 'EOF' > .gitignore
+# Ignore compiled binaries and build files
+*
+!*/
+!*.cpp
+!*.h
+!*.hpp
+!*.md
+!.gitignore
+EOF
